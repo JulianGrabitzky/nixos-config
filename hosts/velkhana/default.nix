@@ -26,6 +26,14 @@
 
   programs.nix-ld.enable = true;
 
+  environment.systemPackages = [
+    (pkgs.python3.withPackages (pythonPackages: with pythonPackages; [
+      dbus-python
+      cryptography
+      tkinter
+    ]))
+  ];
+
   users.users.julian = {
     isNormalUser = true;
     description = "julian";

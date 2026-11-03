@@ -20,7 +20,6 @@ in
     brave
     bitwarden-desktop
     bun
-    discord
     fastfetch
     firefox
     freecad
