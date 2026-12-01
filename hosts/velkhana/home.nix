@@ -26,6 +26,7 @@ in
     git
     git-xet
     ghostty
+    llmAgents.antigravity-cli
     llmAgents.codex
     llmAgents.claude-code
     llmAgents.herdr
