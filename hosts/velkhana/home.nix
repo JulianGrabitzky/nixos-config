@@ -22,6 +22,7 @@ in
     bun
     fastfetch
     firefox
+    forgejo-cli
     freecad
     git
     git-xet
